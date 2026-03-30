@@ -1,7 +1,7 @@
 # oss-audit--24BAI10336-
 # OSS Audit — Git
-**Student Name:** Tejasav Bhasin
-**Roll Number:** 24BAI10336
+**Student Name:** Charutosh dixit
+**Roll Number:** 24BAI10778
 **Course:** Open Source Software
 **Software Audited:** Git (GPL v2)
 
